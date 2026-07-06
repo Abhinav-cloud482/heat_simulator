@@ -54,7 +54,6 @@ An interactive **2D Heat Diffusion Simulator** built with **Python**, **NumPy**,
 - Combines explicit and implicit approaches
 
 
-
 ## Requirements
 
 - Python 3.9+
