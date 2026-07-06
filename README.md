@@ -33,48 +33,6 @@ An interactive **2D Heat Diffusion Simulator** built with **Python**, **NumPy**,
 - Built-in numerical stability protection
 - Live visualization using Matplotlib animation
 
-
-## Preview
-
-> Add a GIF or screenshot here after uploading your project.
-
-Example:
-
-```
-images/demo.gif
-```
-
-or
-
-```markdown
-![Simulation](images/demo.gif)
-```
-
-
-## Mathematical Model
-
-The simulator solves the **2D Heat Equation**
-
-\[
-\frac{\partial T}{\partial t}
-=
-\alpha
-\left(
-\frac{\partial^2 T}{\partial x^2}
-+
-\frac{\partial^2 T}{\partial y^2}
-\right)
-+
-Q
-\]
-
-where
-
-- **T** = Temperature
-- **α** = Thermal diffusivity
-- **Q** = Heat source
-
-
 ## Numerical Methods
 
 ### Explicit Method
@@ -96,18 +54,6 @@ where
 - Combines explicit and implicit approaches
 
 
-## Project Structure
-
-```
-heat-diffusion/
-│
-├── heat_diffusion.py
-├── README.md
-├── requirements.txt
-└── images/
-    └── demo.gif
-```
-
 
 ## Requirements
 
@@ -119,12 +65,6 @@ heat-diffusion/
 Install dependencies:
 
 ```bash
-pip install -r requirements.txt
-```
-
-or
-
-```bash
 pip install numpy scipy matplotlib
 ```
 
@@ -134,19 +74,19 @@ pip install numpy scipy matplotlib
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/heat-diffusion.git
+git clone https://github.com/Abhinav-cloud482/heat-simulator.git
 ```
 
 Navigate into the project
 
 ```bash
-cd heat-diffusion
+cd heat-simulator
 ```
 
 Run
 
 ```bash
-python heat_diffusion.py
+python heat_sim.py
 ```
 
 
@@ -170,20 +110,6 @@ python heat_diffusion.py
 
 - Fixed (Dirichlet)
 - Neumann (Zero Flux)
-
-
-## Numerical Stability
-
-The explicit solver automatically limits the timestep using
-
-\[
-dt_{max}
-=
-0.2
-\frac{dx^2}{\alpha}
-\]
-
-to prevent divergence.
 
 
 ## Simulation Components
@@ -256,3 +182,8 @@ Feel free to :
 ## License
 
 This project is licensed under the MIT License.
+
+
+## Author
+
+**Abhinav Dixit**
